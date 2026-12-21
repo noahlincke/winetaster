@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+/results/
+*.log
+/.venv/
+/build/
+/dist/
+*.egg-info/
+/library-classified.csv
+/my-library.csv
+/classified.csv
+/steam-tray.exe

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "winetaster"
+version = "0.1.0"
+description = "Look up Steam games and observe Wine launches on macOS"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/noahlincke/winetaster"
+Issues = "https://github.com/noahlincke/winetaster/issues"
+
+[project.scripts]
+winetaster = "winetaster.cli:main"
+
+[tool.setuptools]
+packages = ["winetaster", "winetaster.sources"]
+
+[tool.setuptools.package-data]
+winetaster = ["helper/*.swift"]
