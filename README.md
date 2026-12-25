@@ -2,6 +2,8 @@
 
 Find a starting point for a Windows Steam game on a Mac. Look up its graphics options, see what happens when you launch it through Wine, or put it in Finder.
 
+[Download Winetaster](https://github.com/noahlincke/winetaster/releases/latest) · [Leave a tip](https://github.com/sponsors/noahlincke?frequency=one-time)
+
 | I want to… | Command | What it does |
 | --- | --- | --- |
 | [Check one game](#look-up-a-game) | `suggest` | Looks up a Mac build, graphics API, engine and anti-cheat reports |
